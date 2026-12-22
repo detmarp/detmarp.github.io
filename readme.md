@@ -2,14 +2,13 @@
 
 2022-
 
-## cryptidice
-[cryptidice site](https://detmarp.github.io/cryptidice) | [cryptidice repo](https://github.com/detmarp/cryptidice)
+## balloon
+[balloon site](https://detmarp.github.io/balloon) | [balloon repo](https://github.com/detmarp/balloon)
 
-2026-
+2027-
 
-<iframe src="./cryptidice" frameborder="0" style="width: 100%; max-width: 250px; height: 150px; border: 1px solid #ddd; background: #eee;"></iframe>
-[cryptidice](./cryptidice)
-
+<iframe src="./balloon" frameborder="0" style="width: 100%; max-width: 250px; height: 150px; border: 1px solid #ddd; background: #eee;"></iframe>
+[balloon](./balloon)
 
 ## escape
 [escape site](https://detmarp.github.io/escape) | [escape repo](https://github.com/detmarp/escape)
@@ -24,6 +23,14 @@
 
 <iframe src="./escape/paxi" frameborder="0" style="width: 100%; max-width: 250px; height: 150px; border: 1px solid #ddd; background: #eee;"></iframe>
 [paxi](./escape/paxi) - Towers of Hanoi
+
+## cryptidice
+[cryptidice site](https://detmarp.github.io/cryptidice) | [cryptidice repo](https://github.com/detmarp/cryptidice)
+
+2026-
+
+<iframe src="./cryptidice" frameborder="0" style="width: 100%; max-width: 250px; height: 150px; border: 1px solid #ddd; background: #eee;"></iframe>
+[cryptidice](./cryptidice)
 
 ## three_next
 [three_next site](https://detmarp.github.io/three_next) | [three_next repo](https://github.com/detmarp/three_next)
